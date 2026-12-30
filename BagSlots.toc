@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: BagSlots
+## Notes: Muestra las casillas libres del inventario y, si eres cazador, tus flechas y balas.
+## Author: fabarcad
+## Version: 1.1
+## SavedVariables: BagSlotsDB
+
+BagSlots.lua
